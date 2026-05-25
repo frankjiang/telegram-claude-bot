@@ -130,4 +130,4 @@ Logs are written to both stderr (with color) and `bot.log` (rotating, 10 MB max,
 
 ## License
 
-MIT
+Apache-2.0
